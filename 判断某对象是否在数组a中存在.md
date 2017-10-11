@@ -6,4 +6,4 @@ console.log(JSON.stringify(a).indexOf(JSON.stringify(b))!=-1);
 ```
 
 ##### 或者，
-`利用a.toString()的方法`
+```利用a.toString()的方法```
