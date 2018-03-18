@@ -1,0 +1,1 @@
+[如何写一个通用的README规范](https://juejin.im/post/5aaa06e4f265da237b21cf63?utm_source=gold_browser_extension)
