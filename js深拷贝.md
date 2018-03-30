@@ -1,5 +1,5 @@
-#### [参考地址](https://juejin.im/post/5abd8ee1518825558a06b827?utm_source=gold_browser_extension)
-#### 方法：
+#### 一. [参考地址](https://juejin.im/post/5abd8ee1518825558a06b827?utm_source=gold_browser_extension)
+#### 二. 方法：
 ```
 var obj = {
 	name: '隔壁老王',
@@ -47,3 +47,6 @@ deepClone(obj, obj1);
 3. 判断对象还是数组有多种方法，举出常见的三种：分别是constructor、instanceof和toString()方法。这里最好用toString()方法，因为在有父子域之间拷贝的情况，constructor和instanceof这两种是不好用的。
 4. 注意到origin[prop] !== null这句了么？为啥要加上它，因为typeof(null)也是'object'。
 5. 深拷贝的结果是，保留obj1本身具有的属性，且复制obj的属性后，与obj相互独立。
+
+#### 三. 考虑正则等的深拷贝
+[参考地址](https://juejin.im/post/5abb55ee6fb9a028e33b7e0a?utm_source=gold_browser_extension)
