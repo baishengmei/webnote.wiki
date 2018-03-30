@@ -46,3 +46,4 @@ deepClone(obj, obj1);
 2. js有六大数据类型（不讨论ES6新增的Symbol类型）：number，string，boolean，undefined，null，object。其中，object属于引用值，具体包括狭义的object，array，function。
 3. 判断对象还是数组有多种方法，举出常见的三种：分别是constructor、instanceof和toString()方法。这里最好用toString()方法，因为在有父子域之间拷贝的情况，constructor和instanceof这两种是不好用的。
 4. 注意到origin[prop] !== null这句了么？为啥要加上它，因为typeof(null)也是'object'。
+5. 深拷贝的结果是，保留obj1本身具有的属性，且复制obj的属性后，与obj相互独立。
