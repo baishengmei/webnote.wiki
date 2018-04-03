@@ -18,3 +18,8 @@ Fast-forwarded master to dev.
 **此时已经将分支dev合并到master上**
 **注意：这里如果有冲突，同理，解决冲突，并git rebase --continue解决**
 ```
+
+
+#### 1. git rebase -i commit号（一般为自己commit的前一条）
+#### 2. 把除了第一条之外的改为s，保存；
+#### 3. 弹出新的框，修改commit，并提交
