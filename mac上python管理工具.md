@@ -1,27 +1,27 @@
 #### pyenv
 #### [参考地址](https://github.com/pyenv/pyenv#homebrew-on-mac-os-x)
 
-***背景：mac上默认已安装2.7版本，现在想安装管理多版本python，比如3.6.5，并切换到3.6.5版本*
+**<font color=red>背景：mac上默认已安装2.7版本，现在想安装管理多版本python，比如3.6.5，并切换到3.6.5版本</font>**
 
 ## 操作过程介绍
 
-### 1. You can also install pyenv using the Homebrew package manager for Mac OS X
+#### 1. You can also install pyenv using the Homebrew package manager for Mac OS X
 ```
 brew update
 $ brew install pyenv
 ```
 
-### 2. Add pyenv init to your shell to enable shims and autocompletion. Please make sure eval "$(pyenv init -)" is placed toward the end of the shell configuration file since it manipulates PATH during the initialization.
+#### 2. Add pyenv init to your shell to enable shims and autocompletion. Please make sure eval "$(pyenv init -)" is placed toward the end of the shell configuration file since it manipulates PATH during the initialization.
 ```
 echo -e 'if command -v pyenv 1>/dev/null 2>&1; then\n  eval "$(pyenv init -)"\nfi' >> ~/.bash_profile
 ```
 
-### 3. Restart your shell so the path changes take effect. You can now begin using pyenv.
+#### 3. Restart your shell so the path changes take effect. You can now begin using pyenv.
 ```
 exec "$SHELL"
 ```
 
-### 4. Install Python versions into $(pyenv root)/versions. For example, to download and install Python 2.7.8, run:
+#### 4. Install Python versions into $(pyenv root)/versions. For example, to download and install Python 2.7.8, run:
 ```
 pyenv install 3.6.5
 ```
