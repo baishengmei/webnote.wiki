@@ -50,3 +50,5 @@ if which pyenv > /dev/null; then eval "$(pyenv init -)"; fi
 #### 8. 切换命令： pyenv global 3.6.5
 #### 9. 最后呢，python --version查看当前python版本
 
+### [比较好的问题总结文章](http://www.codeweblog.com/%E8%AE%B0%E5%BD%95mac%E4%B8%8B%E5%AE%89%E8%A3%85pyenv%E6%97%B6%E6%89%80%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98/)
+
