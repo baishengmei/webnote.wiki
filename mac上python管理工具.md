@@ -1,7 +1,7 @@
 #### pyenv
 #### [参考地址](https://github.com/pyenv/pyenv#homebrew-on-mac-os-x)
 
-**<font color=red>背景：mac上默认已安装2.7版本，现在想安装管理多版本python，比如3.6.5，并切换到3.6.5版本</font>**
+**<font red>背景：mac上默认已安装2.7版本，现在想安装管理多版本python，比如3.6.5，并切换到3.6.5版本</font>**
 
 ## 操作过程介绍
 
