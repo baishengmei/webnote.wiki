@@ -12,9 +12,10 @@
 
 ## 方案二： 安装nvm（推荐）
 > 
-> #### 1. 安装nvm： `brew install nvm `
-> #### 2. 使nvm生效： `source $(brew --prefix nvm)/nvm.sh `
-> #### 3. 查看可用node版本：`nvm ls-remote`
-> #### 4. 安装某node版本：`nvm install 8.11.3`
-> #### 5. 切换node版本： `nvm use 8.11.3`
+> #### 1. 安装brew： `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+> #### 2. 安装nvm： `brew install nvm `
+> #### 3. 使nvm生效： `source $(brew --prefix nvm)/nvm.sh `
+> #### 4. 查看可用node版本：`nvm ls-remote`
+> #### 5. 安装某node版本：`nvm install 8.11.3`
+> #### 6. 切换node版本： `nvm use 8.11.3`
 > #### [参考地址](https://blog.csdn.net/zly9923218/article/details/53420065)
