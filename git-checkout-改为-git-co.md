@@ -1,5 +1,5 @@
 
-`cd ~` 
+`cd ~`   
 `ls -a`  
 `vi .gitconfig`  
 
