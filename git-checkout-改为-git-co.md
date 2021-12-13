@@ -1,9 +1,11 @@
 
-`cd ~`
-`ls -a`
-`vi .gitconfig`
+`cd ~` 
 
-在.gitconfig中增加以下代码：
+`ls -a`  
+`vi .gitconfig`  
+
+
+在.gitconfig中增加以下代码：  
 `[alias]
    co = checkout`
     
