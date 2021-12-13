@@ -5,6 +5,6 @@
 
 
 在.gitconfig中增加以下代码：  
-`[alias]
+`[alias]  
    co = checkout`
     
